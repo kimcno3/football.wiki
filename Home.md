@@ -25,17 +25,17 @@
 ### 📎 다른 설계 도안이 궁금하다면?
 - **아키텍처 설계 도안** 
 
-  ➡️ [링크](https://github.com/f-lab-edu/football/wiki/Application-Architecture)로 이동해주세요.
+  ➡️ [링크](https://github.com/kimcno3/football/wiki/Application-Architecture)로 이동해주세요.
 
 - **AWS 인프라스트럭처 도안** 
 
-  ➡️ [링크](https://github.com/f-lab-edu/football/wiki/AWS-InfraStructure)로 이동해주세요.
+  ➡️ [링크](https://github.com/kimcno3/football/wiki/AWS-InfraStructure)로 이동해주세요.
 
 ## 📌 ERD
 ![football_add_chat](https://user-images.githubusercontent.com/77563468/179156877-057c161e-eab5-4d0f-afdf-554781360aa8.png)
 
 ## 📌 Use Case
-> [상세 설명](https://github.com/f-lab-edu/football/wiki/Use-Case) 페이지로 이동해주세요.
+> [상세 설명](https://github.com/kimcno3/football/wiki/Use-Case) 페이지로 이동해주세요.
 
 ## 📌 Trouble Shooting
-> [상세설명](https://github.com/f-lab-edu/football/wiki/Trouble-Shooting) 페이지로 이동해주세요.
+> [상세설명](https://github.com/kimcno3/football/wiki/Trouble-Shooting) 페이지로 이동해주세요.
